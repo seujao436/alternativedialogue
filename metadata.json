@@ -1,0 +1,7 @@
+{
+  "name": "Sandbox de Chamadas de Função com Áudio Nativo",
+  "description": "Crie seu próprio aplicativo de Chamadas de Função com Áudio Nativo! Um sandbox interativo para experimentar transmissão de áudio nativa e chamadas de função usando a API Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
